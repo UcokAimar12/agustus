@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Untuk Pikaa 💙</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         MUSIK
+    ========================== -->
+
+    <audio id="music" loop>
+        <source src="music/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" onclick="toggleMusic()">
+        🎵 Musik
+    </button>
+
+
+    <!-- =========================
+         OPENING
+    ========================== -->
+
+    <section class="hero" id="home">
+
+        <div class="floating-hearts">
+            <span>💙</span>
+            <span>♡</span>
+            <span>💙</span>
+            <span>♡</span>
+            <span>💙</span>
+            <span>♡</span>
+        </div>
+
+        <div class="hero-content">
+
+            <p class="subtitle">
+                Ada Kejutan Untukmu Sayangg...
+            </p>
+
+            <h1>
+                For My Love
+                <span>💙💙💙</span>
+            </h1>
+
+            <p class="hero-text">
+                Hari ini bukan hari biasa,
+                karena hari ini adalah hari lahir
+                seseorang yang sangat berarti bagi abang.
+            </p>
+
+            <div class="gift">
+                🎁
+            </div>
+
+            <button class="main-btn" onclick="startSurprise()">
+                Buka Kejutan 💙
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         BIRTHDAY
+    ========================== -->
+
+    <section class="birthday hidden" id="birthday">
+
+        <div class="section-content">
+
+            <p class="subtitle">
+                Finally...
+            </p>
+
+            <h2>
+                Happy Birthday
+                <span>Sayangg 🎂</span>
+            </h2>
+
+            <p class="paragraph">
+                Selamat ulang tahun sayangg.
+                Semoga hari ini menjadi awal dari banyak
+                kebahagiaan baru dalam hidup adek.
+            </p>
+
+            <div class="cake">
+                🎂
+            </div>
+
+            <p class="paragraph">
+                Abang punya beberapa hal yang ingin
+                abang tunjukin.
+            </p>
+
+            <button class="main-btn" onclick="showMemories()">
+                Lihat Kenangan Kita 📸
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MEMORIES
+    ========================== -->
+
+    <section class="memories hidden" id="memories">
+
+        <div class="section-content">
+
+            <p class="subtitle">
+                A little piece of us
+            </p>
+
+            <h2>
+                Our Memories 📸
+            </h2>
+
+            <p class="paragraph">
+                Dua belas foto, banyak cerita,
+                dan begitu banyak momen yang 
+                 pernah kita lewati bersama.
+            </p>
+
+
+            <div class="gallery">
+
+                <div class="photo-card">
+                    <img src="foto/foto1.jpg">
+                    <p>Awal dari banyak cerita 💙</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto2.jpg">
+                    <p>Senyum yang selalu abang suka.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto3.jpg">
+                    <p>Salah satu momen favorit abang.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto4.jpg">
+                    <p>Bahagia yang sederhana.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto5.jpg">
+                    <p>Selalu ada cerita di setiap foto.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto6.jpg">
+                    <p>Semoga momen seperti ini terus ada.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto7.jpg">
+                    <p>Terima kasih sudah hadir.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto8.jpg">
+                    <p>Adek dengan segala keunikannya. 💙</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto9.jpg">
+                    <p>Satu lagi kenangan yang abang simpan.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto10.jpg">
+                    <p>Semoga kita punya lebih banyak cerita.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto11.jpg">
+                    <p>Terima kasih untuk semuanya.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto/foto12.jpeg">
+                    <p>Untuk Pikaa tersayang. 💙</p>
+                </div>
+
+            </div>
+
+            <button class="main-btn" onclick="showLetter()">
+                Ada Surat Untuk Adek 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         LETTER
+    ========================== -->
+
+    <section class="letter-section hidden" id="letter">
+
+        <div class="section-content">
+
+            <div class="letter-icon">
+                💌
+            </div>
+
+            <p class="subtitle">
+                Untuk seseorang yang abang sayang...
+            </p>
+
+            <h2>
+                Untuk, Kesayangan Abangg 💙
+            </h2>
+
+
+            <div class="letter">
+
+                <p>
+                    Selamat ulang tahun, sayangg. 🎂💙
+                </p>
+
+                <p>
+                    Hari ini adalah hari yang spesial karena
+                    seseorang yang sangat berarti bagi abang
+                    sedang bertambah usia.
+                </p>
+
+                <p>
+                    Adek mungkin tidak selalu tahu seberapa
+                    berartinya kehadiran adek bagi abang.
+                    Tapi abang ingin adek tahu bahwa setiap
+                    waktu yang kita habiskan bersama selalu
+                    punya tempat tersendiri di hati abang.
+                </p>
+
+                <p>
+                    Terima kasih sayangg karena sudah hadir dalam hidup
+                    abang. Terima kasih untuk semua tawa,
+                    perhatian, cerita, dan hal-hal kecil yang 
+                    sangat berarti bagi abang.
+                </p>
+ 
+                <p>
+                    Di ulang tahun adek kali ini, abang berdoa
+                    semoga adek selalu diberikan kesehatan,
+                    kebahagiaan, kemudahan dalam mengejar
+                    semua impian, dan selalu dikelilingi
+                    oleh orang-orang yang menyayangi adek.
+                </p>
+
+                <p>
+                    Semoga usia yang baru ini membawa banyak
+                    hal baik dalam kehidupan adek.
+                    Semoga semua yang adek semogakan
+                    perlahan menjadi kenyataan.
+                </p>
+
+                <p>
+                    Dan kalau abang boleh punya satu harapan,
+                    abang ingin tetap menjadi seseorang yang
+                    bisa menemani adek melewati banyak cerita
+                    di hari-hari berikutnya.
+                </p>
+
+                <p>
+                    Tidak harus selalu sempurna.
+                    Tidak harus selalu bahagia.
+                    Yang penting, semoga kita selalu bisa
+                    saling mengerti, saling mendukung,
+                    dan saling menjaga.
+                </p>
+
+                <p>
+                    Sekali lagi...
+                </p>
+
+                <p class="love-text">
+                    Selamat ulang tahun, Sayangg. 💙
+                </p>
+
+                <p class="love-text">
+                    I Love You. ❤️
+                </p>
+
+            </div>
+
+            <button class="main-btn" onclick="showFinal()">
+                Ada Satu Hal Lagi... 💙
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FINAL
+    ========================== -->
+
+    <section class="final hidden" id="final">
+
+        <div class="final-content">
+
+            <div class="big-heart">
+                💙
+            </div>
+
+            <p class="subtitle">
+                This is for you...
+            </p>
+
+            <h2>
+                Happy Birthday,
+                <span>Sayangg</span>
+            </h2>
+
+            <p class="final-text">
+                Semoga di usia yang baru ini,
+                langkah adek selalu dipenuhi hal-hal baik.
+            </p>
+
+            <p class="final-text">
+                Semoga semua impian adek tercapai,
+                semoga adek selalu bahagia,
+                dan semoga senyum itu selalu ada.
+            </p>
+
+            <div class="divider">
+                ♥
+            </div>
+
+            <h3>
+                Abang ❤️ Adek
+            </h3>
+
+            <p class="signature">
+                With love,<br>
+                Pacar Gantengmu 💙
+            </p>
+
+            <p class="birthday-final">
+                🎂 HAPPY BIRTHDAY 🎂
+            </p>
+
+            <button class="main-btn" onclick="restart()">
+                Ulangi dari Awal 💙
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+        const music = document.getElementById("music");
+
+        function toggleMusic() {
+
+            if (music.paused) {
+
+                music.play();
+
+            } else {
+
+                music.pause();
+
+            }
+
+        }
+
+
+        function startSurprise() {
+
+            music.play().catch(() => {});
+
+            document.getElementById("home").classList.add("hidden");
+
+            document.getElementById("birthday").classList.remove("hidden");
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+
+        function showMemories() {
+
+            document.getElementById("birthday").classList.add("hidden");
+
+            document.getElementById("memories").classList.remove("hidden");
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+
+        function showLetter() {
+
+            document.getElementById("memories").classList.add("hidden");
+
+            document.getElementById("letter").classList.remove("hidden");
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+
+        function showFinal() {
+
+            document.getElementById("letter").classList.add("hidden");
+
+            document.getElementById("final").classList.remove("hidden");
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+
+        function restart() {
+
+            document.getElementById("final").classList.add("hidden");
+
+            document.getElementById("home").classList.remove("hidden");
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
